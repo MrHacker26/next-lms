@@ -5,7 +5,6 @@ import { isTeacher } from '@/lib/teacher'
 
 type Attachment = Promise<{
   courseId: string
-  attachmentId: string
 }>
 
 export async function POST(request: NextRequest, { params }: { params: Attachment }) {
